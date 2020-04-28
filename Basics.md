@@ -1,5 +1,3 @@
-# Basics
-
 Here you will find information on how to get your computing accounts and grid certificates to start using the Analyzer framework.
 
 ## Getting your computing accounts
