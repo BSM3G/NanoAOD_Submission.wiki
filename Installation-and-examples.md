@@ -46,7 +46,7 @@ To check the status of your condor jobs:
 ```
 condor_q <username>
 ```
-You can also use the LPC online tool to monitor the status of your jobs: [https://landscape.fnal.gov/lpc/](https://landscape.fnal.gov/lpc/d/000000175/lpc-summary?orgId=1).
+You can also use the LPC online tool to monitor the status of your jobs: [https://landscape.fnal.gov/lpc/](https://landscape.fnal.gov/lpc/d/000000175/lpc-summary?orgId=1). Make sure you open this link in the browser you installed your CMS grid certificate.
 
 Once the jobs are done (i.e. disappear from the queue), you want to combine the output files for each individual input file analyzed. For this, we use the `add_root_files.py` script:
 ```
