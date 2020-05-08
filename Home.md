@@ -7,4 +7,4 @@ If you have suggestions or need more information, please contact Brandon Soubasi
 ## Installation
 The installation follows that from the NanoAOD Analyzer framework described [here](https://github.com/VandyHEP/NanoAOD_Analyzer/wiki/Installation#installation-of-the-nanoaod-analyzer-framework). Make sure you go through these instructions first. We start from the point where you already cloned the Analyzer repository to your local CMSSW area.
 
-See the dedicated [Installation page](https://github.com/VandyHEP/NanoAOD_Submission/wiki/Installation) for this framework.
+See the dedicated [Installation page](https://github.com/VandyHEP/NanoAOD_Submission/wiki/Installation-and-examples) for this framework.
